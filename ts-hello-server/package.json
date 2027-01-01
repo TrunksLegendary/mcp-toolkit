@@ -1,0 +1,22 @@
+{
+  "name": "ts-hello-server",
+  "version": "1.0.0",
+  "description": "Minimal TypeScript MCP server example (single 'hello' tool over stdio).",
+  "main": "src/server.ts",
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "build": "tsc"
+  },
+  "keywords": ["mcp", "model-context-protocol"],
+  "author": "Hiren Patel",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.1",
+    "zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

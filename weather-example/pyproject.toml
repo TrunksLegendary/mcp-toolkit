@@ -1,0 +1,9 @@
+[project]
+name = "weather-example"
+version = "0.1.0"
+description = "US weather tools for MCP, following Anthropic's quickstart"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.25.0,<2",
+]
